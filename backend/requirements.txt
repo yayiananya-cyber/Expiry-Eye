@@ -1,0 +1,9 @@
+Flask>=3.0,<4
+python-dotenv>=1.0
+pytesseract>=0.3.10
+Pillow>=10.0
+opencv-python-headless>=4.8
+numpy>=1.26
+requests>=2.31
+firebase-admin>=6.5
+gunicorn>=21.2

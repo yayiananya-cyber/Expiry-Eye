@@ -1,5 +1,9 @@
 ExpiryEye 👁️
 
+## Live site
+
+Use ExpiryEye here: [https://expiry-eye-b8b07.web.app](https://expiry-eye-b8b07.web.app)
+
 About
 
 ExpiryEye is an AI-powered web application that helps users track product expiry dates and reduce food waste.

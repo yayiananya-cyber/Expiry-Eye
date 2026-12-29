@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: expiryeye-api
+    runtime: docker
+    plan: free
+    region: singapore
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: AUTH_REQUIRED
+        value: "true"
+      - key: STORE_BACKEND
+        value: firestore
+      - key: CORS_ORIGINS
+        value: https://expiry-eye-b8b07.web.app,https://expiry-eye-b8b07.firebaseapp.com
+      - key: FIREBASE_CREDENTIALS_JSON
+        sync: false
